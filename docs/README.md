@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./logo.png" alt="Logo" width="50%">
+  <img src="./logo.png" alt="Logo" width="30%">
 </div>
 
 # Setupcompat Patcher
